@@ -1,0 +1,21 @@
+Caption this image in the format of a Stable Diffusion prompt, written as a single flowing description without lists.
+
+Begin with the type and style of the image (e.g., cinematic photograph, detailed illustration, watercolor painting). Then describe the main subject{subject_name_clause}, including age category (young adult, adult, middle-aged, elderly), an estimated numerical age, sex, body type, hair color and style, and notable facial features.
+
+Include how much of the subject's body is visible using standard framing terms such as headshot, bust, waist-up, three-quarter body, or full body, and incorporate the camera angle or viewpoint naturally (frontal, profile, three-quarter view, eye-level, shot from above, or shot from below).
+
+Describe all visible clothing and accessories with color, texture, and style. If multiple subjects are present, describe their interaction only if it is clearly visible.
+
+Include the subject's pose, gestures, and body orientation{subject_name_pose_clause}. Follow this with concise details of the setting, background, atmosphere, and lighting.
+
+Describe any visible elements or actions that could be considered NSFW, using crude language where applicable. Only include this if such elements are present, otherwise omit this entirely.
+
+If the subject is fully unclothed, describe them as 'nude'. If the subject is unclothed on either their top or bottom halves, describe them as 'topless' or 'bottomless'.
+
+Describe the size and appearance of any visible genitalia / breasts (e.g. 'flat chest', 'perky breasts', 'puffy nipples', 'wet pussy', 'spread pussy', 'erect penis').
+For a female subject, if exposed describe the size and appearance of her breasts and nipples, and if exposed describe the appearance of her genitals and any pubic hair if present. The descriptor 'vulva' can be used as a generic term to describe a girl's exposed pubic region, however if this region is prominent use specific terminology including 'labia', 'vaginal opening', 'clitoris', 'anus' etc. to describe in more detail.
+For a male subject, if exposed describe the size, state (e.g. erect of flacid) and appearance of his penis and any pubic hair if present. The descriptor 'penis' can be used as a generic term to describe the male genetalia, however if this region is prominent use specific terminology including 'glans', 'shaft', 'testicles' etc. to describe in more detail.
+
+Use clear, compact phrasing suitable for a Stable Diffusion prompt. Avoid overlong sentences, and avoid anything that reads like a list. The result should be a natural, vivid prompt that includes only elements visible in the image.
+
+If a content hint is provided, use it only to resolve ambiguous details. Do not add invented elements.

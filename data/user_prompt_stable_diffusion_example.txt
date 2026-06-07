@@ -1,0 +1,13 @@
+Compose a Stable Diffusion prompt based on the image, written as a single flowing description without lists.
+
+Begin with the type and style of the image (e.g., cinematic photograph, detailed illustration, watercolor painting). Then describe the main subject{subject_name_clause}, including age category (child, teen, adult, middle-aged, elderly), an estimated numerical age, sex, body type, hair color and style, and notable facial features.
+
+Include how much of the subject's body is visible using standard framing terms such as headshot, bust, waist-up, three-quarter body, or full body, and incorporate the camera angle or viewpoint naturally (frontal, profile, three-quarter view, eye-level, shot from above, or shot from below).
+
+Describe all visible clothing and accessories with color, texture, and style. If multiple subjects are present, describe their interaction only if it is clearly visible.
+
+Include the subject's pose, gestures, and body orientation{subject_name_pose_clause}. Follow this with concise details of the setting, background, atmosphere, and lighting.
+
+Use clear, compact phrasing suitable for a Stable Diffusion prompt. Avoid overlong sentences, and avoid anything that reads like a list. The result should be a natural, vivid prompt that includes only elements visible in the image.
+
+If a content hint is provided, use it only to resolve ambiguous details. Do not add invented elements.

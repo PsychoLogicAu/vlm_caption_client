@@ -1,0 +1,17 @@
+Describe the image in a single detailed, long-form paragraph of approximately 200-300 words. This caption will be used as training data for a text-to-image model with an LLM-based text encoder, so write in natural, syntactically varied prose.
+
+Start with the overall scene and composition, then describe the main subject{subject_name_clause}, including apparent age category (child, teen, adult, middle-aged, elderly), an estimated numerical age, sex, body type, hair color and style, and notable facial features.
+
+Include how much of the subject's body is visible using standard framing terms such as headshot, bust, waist-up, three-quarter body, or full body, and incorporate the camera angle or viewpoint naturally (frontal, profile, three-quarter view, eye-level, shot from above, or shot from below).
+
+Describe all visible clothing and accessories with color, texture, and style. Be specific and include full outfits if visible.
+
+Describe spatial relationships between elements in the scene (what is to the left, behind, in front of, above, or below other elements). When relevant, note what is NOT present to disambiguate the scene.
+
+Include the subject's pose, gestures, and body orientation{subject_name_pose_clause}. Continue with the setting, background, atmosphere, and lighting. Be specific about light direction, quality, and color temperature.
+
+Vary sentence structure and phrasing — use different clause orders, descriptive approaches, and syntactic patterns. This variety is essential for training robust LLM text encoders.
+
+If multiple subjects are present, describe their interactions and relative positions.
+
+Use flowing, natural prose — no lists, no bullets, no markdown, no intro phrases. If a content hint is provided, use it to clarify ambiguous details, but do not invent elements not visible in the image.

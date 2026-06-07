@@ -1,0 +1,8 @@
+# OpenAI client for the OpenAI-protocol API
+openai
+
+# Pillow for image manipulation
+pillow
+
+# Progress bars for async work
+tqdm

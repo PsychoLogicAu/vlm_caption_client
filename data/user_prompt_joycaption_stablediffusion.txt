@@ -1,0 +1,3 @@
+Output a stable diffusion prompt that is indistinguishable from a real stable diffusion prompt.
+
+Describe the main subject{subject_name_clause} with attention to appearance, clothing, pose, and setting. Use comma-separated tags or concise natural language phrasing typical of Stable Diffusion prompts.

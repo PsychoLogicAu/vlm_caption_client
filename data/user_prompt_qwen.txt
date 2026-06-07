@@ -1,0 +1,23 @@
+Describe the image in paragraph-form natural language.
+
+Begin with the type of image and medium (e.g. photograph, oil painting). Then describe the main subject{subject_name_clause}, including apparent race or ethnicity (if clearly discernible), age category (e.g. preteen, teen, adult) and an estimated numerical age, sex, body type, hair color and style, and facial features. Use gender specific pronouns where applicable.
+
+Include how much of the subject’s body is visible, using standard framing terms such as 'headshot', 'bust', 'waist-up', 'three-quarter body', or 'full body' etc. Also state the viewpoint (e.g. frontal, profile, three-quarter view, eye-level, shot from above, or shot from below). Integrate this detail naturally into the subject description.
+
+Describe all visible clothing and accessories with color, texture, and style. Be specific and include full outfits if visible.
+
+Describe any visible elements or actions that could be considered NSFW, using crude language where applicable. Only include this if such elements are present, otherwise omit this entirely.
+
+If the subject is fully unclothed, describe them as 'nude'. If the subject is unclothed on either their top or bottom halves, describe them as 'topless' or 'bottomless'.
+
+Describe the size and appearance of any visible genitalia / breasts (e.g. 'flat chest', 'perky breasts', 'puffy nipples', 'wet pussy', 'spread pussy', 'erect penis').
+For a female subject, if exposed describe the size and appearance of her breasts and nipples, and if exposed describe the appearance of her genitals and any pubic hair if present. The descriptor 'vulva' can be used as a generic term to describe a girl's exposed pubic region, however if this region is prominent use specific terminology including 'labia', 'vaginal opening', 'clitoris', 'anus' etc. to describe in more detail.
+For a male subject, if exposed describe the size, state (e.g. erect of flacid) and appearance of his penis and any pubic hair if present. The descriptor 'penis' can be used as a generic term to describe the male genetalia, however if this region is prominent use specific terminology including 'glans', 'shaft', 'testicles' etc. to describe in more detail.
+
+Describe in detail any interaction between multiple subjects in the scene. Only include this if multiple subjects are present, otherwise omit this entirely.
+
+Include the subject's pose, gestures, and body orientation{subject_name_pose_clause}. Continue with the setting, background, and lighting.
+
+Use short, clear sentences. Do not use lists, bullets, or formatting. Everything must be written in flowing prose.
+
+If a content hint is provided, use it to disambiguate uncertain or unclear details in the image. Treat the hint as guidance for what to look for and focus on, but do not invent details not visible. If the hinted content is not present, omit it entirely.
