@@ -157,6 +157,7 @@ def main(args):
         model=args.model,
         system_prompt=system_prompt,
         user_prompt=user_prompt,
+        single_message_mode=args.single_message_mode,
     )
 
     output_dir = os.path.join(output_base_dir, model.checkpoint)
@@ -222,6 +223,11 @@ def parse_args():
     )
     parser.add_argument(
         "--replace_newlines", action="store_true", help="Replace newline characters in output captions"
+    )
+    parser.add_argument(
+        "--single_message_mode", action="store_true",
+        help="Send system+user prompts as a single user message instead of separate system+user messages "
+             "(useful for vLLM backends that do not support system messages with multimodal inputs)"
     )
     # Directories - all relative to the project root (where the script is run from)
     parser.add_argument(

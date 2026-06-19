@@ -27,12 +27,14 @@ class VLLM_OpenAI_Captioner:
         system_prompt: str,
         user_prompt: str,
         checkpoint: Optional[str] = None,
+        single_message_mode: bool = False,
     ):
         # Checkpoint is a legacy field from the old BaseVLMModel — use the `model` param instead.
         # Kept for backward compatibility with the old main.py interface.
         self.checkpoint = checkpoint or model
         self.system_prompt = system_prompt
         self.user_prompt = user_prompt
+        self.single_message_mode = single_message_mode
 
         self.client = AsyncOpenAI(
             api_key=openai_api_key,
@@ -104,15 +106,30 @@ class VLLM_OpenAI_Captioner:
         image = self._preprocess_image(img_path)
         data_uri = self._encode_image_to_data_uri(image, format="PNG")
 
-        messages = [
-            {
-                "role": "user",
-                "content": [
-                    {"type": "text", "text": f"{self.system_prompt}\n{self.user_prompt}"},
-                    {"type": "image_url", "image_url": {"url": data_uri}},
-                ],
-            }
-        ]
+        if self.single_message_mode:
+            # Legacy mode: concatenate system + user into a single user message
+            messages = [
+                {
+                    "role": "user",
+                    "content": [
+                        {"type": "text", "text": f"{self.system_prompt}\n{self.user_prompt}"},
+                        {"type": "image_url", "image_url": {"url": data_uri}},
+                    ],
+                }
+            ]
+        else:
+            # Two-message mode: system role + user role with image
+            # This allows the VLM to properly distinguish system instructions from user input
+            messages = [
+                {"role": "system", "content": self.system_prompt},
+                {
+                    "role": "user",
+                    "content": [
+                        {"type": "text", "text": self.user_prompt},
+                        {"type": "image_url", "image_url": {"url": data_uri}},
+                    ],
+                },
+            ]
 
         chat_response = await self.client.chat.completions.create(
             model=self.checkpoint,
